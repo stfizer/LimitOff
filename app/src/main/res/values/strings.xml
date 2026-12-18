@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LimitOff</string>
+    <string name="xposed_desc">OneUI 9 限制解除：AASA 策略、系统分区签名、共享用户、降级安装、截图安全</string>
+</resources>
